@@ -1,0 +1,69 @@
+# 🚀 Pharmacy Management System - Environment Configuration Template
+
+# Copy this file to .env and fill in your actual values
+
+# =============================================================================
+# MONGODB CONFIGURATION
+# =============================================================================
+MONGODB_URI=mongodb://localhost:27017/medisync
+
+# =============================================================================
+# JWT CONFIGURATION
+# =============================================================================
+JWT_SECRET=your_super_secret_jwt_key_here_make_it_long_and_random
+
+# =============================================================================
+# SERVER CONFIGURATION
+# =============================================================================
+PORT=5000
+NODE_ENV=development
+BASE_URL=http://localhost:5000
+
+# =============================================================================
+# WHATSAPP CONFIGURATION (Chatter.plus - Recommended)
+# =============================================================================
+# Get these from: https://chatter.plus/
+CHATTER_API_KEY=your_chatter_api_key_here
+CHATTER_INSTANCE_ID=your_instance_id_here
+
+# =============================================================================
+# ALTERNATIVE WHATSAPP APIS (Choose one)
+# =============================================================================
+
+# Option 1: Chatter.plus
+# CHATTER_API_KEY=your_chatter_api_key_here
+# CHATTER_INSTANCE_ID=your_instance_id_here
+
+# Option 2: WANotifier
+# WANOTIFIER_API_KEY=your_wanotifier_api_key_here
+# WANOTIFIER_INSTANCE_ID=your_instance_id_here
+
+# Option 3: BlessSMS
+# BLESSSMS_API_KEY=your_blesssms_api_key_here
+# BLESSSMS_SENDER_ID=your_sender_id_here
+
+# =============================================================================
+# FEATURE FLAGS
+# =============================================================================
+ENABLE_SMS_NOTIFICATIONS=true
+ENABLE_WHATSAPP_NOTIFICATIONS=true
+ENABLE_EMAIL_NOTIFICATIONS=false
+
+# =============================================================================
+# RATE LIMITING
+# =============================================================================
+MAX_MESSAGES_PER_MINUTE=10
+MAX_BULK_MESSAGES_PER_DAY=1000
+
+# =============================================================================
+# LOGGING
+# =============================================================================
+LOG_LEVEL=info
+ENABLE_DEBUG_LOGS=false
+
+# =============================================================================
+# SECURITY
+# =============================================================================
+CORS_ORIGIN=http://localhost:3000
+ENABLE_RATE_LIMITING=true
+ENABLE_REQUEST_LOGGING=true

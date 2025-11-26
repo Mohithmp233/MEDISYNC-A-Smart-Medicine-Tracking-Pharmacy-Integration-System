@@ -1,0 +1,136 @@
+{
+  "healthRecords": [
+    {
+      "_id": "record_1",
+      "customerPhone": "9480533031",
+      "type": "Prescription",
+      "date": "2025-11-09",
+      "doctor": "Dr. Rajesh Banerjee",
+      "clinic": "Delhi Heart Hospital",
+      "medicines": "Aspirin 75mg, Atorvastatin 20mg, Metoprolol 50mg",
+      "details": "Post-cardiac checkup. Patient diagnosed with hypertension and high cholesterol. Prescribed for daily intake. Follow-up after 2 weeks.",
+      "dosage": "1-0-1 (Morning and Evening)",
+      "duration": "30 days",
+      "createdAt": "2025-11-09T10:30:00Z"
+    },
+    {
+      "_id": "record_2",
+      "customerPhone": "9480533031",
+      "type": "Lab Report",
+      "date": "2025-11-08",
+      "doctor": "Apollo Diagnostics",
+      "clinic": "Apollo Labs, Delhi",
+      "medicines": "Blood Test, ECG, Lipid Profile",
+      "details": "Complete Blood Count (CBC): Normal. Blood Pressure: 140/90 mmHg (Elevated). Cholesterol: 245 mg/dL (High). LDL: 165 mg/dL (High). HDL: 35 mg/dL (Low). Triglycerides: 200 mg/dL (High). ECG: Normal sinus rhythm.",
+      "testResults": "Results indicate cardiovascular risk. Requires lifestyle modification and medication.",
+      "createdAt": "2025-11-08T14:15:00Z"
+    },
+    {
+      "_id": "record_3",
+      "customerPhone": "9480533031",
+      "type": "Medical History",
+      "date": "2025-10-15",
+      "doctor": "Dr. Priya Sharma",
+      "clinic": "Delhi Child Care Center",
+      "medicines": "Vaccination Records",
+      "details": "Childhood Immunization: Completed. COVID-19 Vaccination: 3 doses completed (Last dose: March 2024). Flu Vaccine: Annual (Last: October 2024). Tetanus: Up to date (Last: 2022).",
+      "createdAt": "2025-10-15T09:00:00Z"
+    },
+    {
+      "_id": "record_4",
+      "customerPhone": "9480533031",
+      "type": "Allergy",
+      "date": "2025-09-20",
+      "doctor": "Dr. Neha Joshi",
+      "clinic": "Delhi Skin Clinic",
+      "medicines": "Penicillin, Sulfonamides, Shellfish",
+      "details": "CRITICAL ALLERGIES: Penicillin (Anaphylaxis risk - causes severe rash and breathing difficulty). Sulfonamides (Severe skin reaction). Shellfish (Oral allergy syndrome). Patient should avoid these substances and carry EpiPen.",
+      "createdAt": "2025-09-20T11:45:00Z"
+    },
+    {
+      "_id": "record_5",
+      "customerPhone": "9480533031",
+      "type": "Prescription",
+      "date": "2025-09-10",
+      "doctor": "Dr. Amit Kumar",
+      "clinic": "Delhi Orthopedic Center",
+      "medicines": "Ibuprofen 400mg, Paracetamol 500mg, Vitamin D3 1000IU",
+      "details": "Lower back pain due to prolonged sitting. Prescribed anti-inflammatory and pain relief medication. Recommended physiotherapy 3 times per week for 4 weeks.",
+      "dosage": "1-1-1 (After meals)",
+      "duration": "15 days",
+      "createdAt": "2025-09-10T15:20:00Z"
+    },
+    {
+      "_id": "record_6",
+      "customerPhone": "9480533031",
+      "type": "Lab Report",
+      "date": "2025-08-25",
+      "doctor": "Max Healthcare Labs",
+      "clinic": "Max Labs, Delhi",
+      "medicines": "Thyroid Function Test (TSH, T3, T4), Liver Function Test",
+      "details": "TSH: 2.5 mIU/L (Normal). T3: 120 ng/dL (Normal). T4: 8.5 µg/dL (Normal). Liver Function: All parameters normal. Bilirubin: 0.8 mg/dL (Normal). ALT: 28 U/L (Normal). AST: 32 U/L (Normal).",
+      "testResults": "All thyroid and liver functions are normal. No abnormalities detected.",
+      "createdAt": "2025-08-25T10:00:00Z"
+    },
+    {
+      "_id": "record_7",
+      "customerPhone": "9480533031",
+      "type": "Prescription",
+      "date": "2025-08-10",
+      "doctor": "Dr. Vikram Deshmukh",
+      "clinic": "Pune Heart Hospital",
+      "medicines": "Omeprazole 20mg, Domperidone 10mg, Antacid suspension",
+      "details": "Gastroesophageal reflux disease (GERD). Avoid spicy food, caffeine, and alcohol. Take medications 30 minutes before meals. Elevate head while sleeping.",
+      "dosage": "1-0-1 (Before breakfast and dinner)",
+      "duration": "30 days",
+      "createdAt": "2025-08-10T13:30:00Z"
+    },
+    {
+      "_id": "record_8",
+      "customerPhone": "9480533031",
+      "type": "Medical History",
+      "date": "2025-07-05",
+      "doctor": "Dr. Sanjay Rao",
+      "clinic": "Bangalore Heart Institute",
+      "medicines": "Previous Surgeries and Conditions",
+      "details": "Appendectomy: 2015 (Age 20). Wisdom Teeth Extraction: 2018. Family History: Father - Hypertension (Age 55), Mother - Diabetes (Age 58). Current Conditions: Hypertension (Diagnosed 2024), High Cholesterol (Diagnosed 2024).",
+      "createdAt": "2025-07-05T08:45:00Z"
+    },
+    {
+      "_id": "record_9",
+      "customerPhone": "+919480533031",
+      "type": "Prescription",
+      "date": "2025-11-09",
+      "doctor": "Dr. Rajesh Banerjee",
+      "clinic": "Delhi Heart Hospital",
+      "medicines": "Aspirin 75mg, Atorvastatin 20mg, Metoprolol 50mg",
+      "details": "Post-cardiac checkup. Patient diagnosed with hypertension and high cholesterol. Prescribed for daily intake. Follow-up after 2 weeks.",
+      "dosage": "1-0-1 (Morning and Evening)",
+      "duration": "30 days",
+      "createdAt": "2025-11-09T10:30:00Z"
+    },
+    {
+      "_id": "record_10",
+      "customerPhone": "+919480533031",
+      "type": "Lab Report",
+      "date": "2025-11-08",
+      "doctor": "Apollo Diagnostics",
+      "clinic": "Apollo Labs, Delhi",
+      "medicines": "Blood Test, ECG, Lipid Profile",
+      "details": "Complete Blood Count (CBC): Normal. Blood Pressure: 140/90 mmHg (Elevated). Cholesterol: 245 mg/dL (High). LDL: 165 mg/dL (High). HDL: 35 mg/dL (Low). Triglycerides: 200 mg/dL (High). ECG: Normal sinus rhythm.",
+      "testResults": "Results indicate cardiovascular risk. Requires lifestyle modification and medication.",
+      "createdAt": "2025-11-08T14:15:00Z"
+    },
+    {
+      "_id": "record_11",
+      "customerPhone": "+919480533031",
+      "type": "Allergy",
+      "date": "2025-09-20",
+      "doctor": "Dr. Neha Joshi",
+      "clinic": "Delhi Skin Clinic",
+      "medicines": "Penicillin, Sulfonamides, Shellfish",
+      "details": "CRITICAL ALLERGIES: Penicillin (Anaphylaxis risk - causes severe rash and breathing difficulty). Sulfonamides (Severe skin reaction). Shellfish (Oral allergy syndrome). Patient should avoid these substances and carry EpiPen.",
+      "createdAt": "2025-09-20T11:45:00Z"
+    }
+  ]
+}

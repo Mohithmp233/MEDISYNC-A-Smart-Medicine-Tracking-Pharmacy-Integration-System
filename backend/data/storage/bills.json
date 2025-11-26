@@ -1,0 +1,86 @@
+{
+  "records": [
+    {
+      "_id": "bill_1762496871159_0njd6q8s0",
+      "billNumber": "BILL-871114-775",
+      "customerPhone": "+919876543210",
+      "customerName": "Test Customer",
+      "pharmacyName": "Test Pharmacy",
+      "medicines": [
+        {
+          "name": "Aspirin",
+          "quantity": 2,
+          "price": 50,
+          "total": 100
+        },
+        {
+          "name": "Paracetamol",
+          "quantity": 1,
+          "price": 30,
+          "total": 30
+        }
+      ],
+      "subtotal": 130,
+      "gst": 23.4,
+      "totalAmount": 153.4,
+      "paymentMethod": "cash",
+      "notes": "",
+      "status": "completed",
+      "createdAt": "2025-11-07T06:27:51.114Z",
+      "storedAt": "2025-11-07T06:27:51.159Z"
+    },
+    {
+      "_id": "bill_1762497009754_o7xz5g5k2",
+      "billNumber": "BILL-009733-694",
+      "customerPhone": "+919876543210",
+      "customerName": "Test Customer",
+      "pharmacyName": "Test Pharmacy",
+      "medicines": [
+        {
+          "name": "Aspirin",
+          "quantity": 2,
+          "price": 50,
+          "total": 100
+        },
+        {
+          "name": "Paracetamol",
+          "quantity": 1,
+          "price": 30,
+          "total": 30
+        }
+      ],
+      "subtotal": 130,
+      "gst": 23.4,
+      "totalAmount": 153.4,
+      "paymentMethod": "cash",
+      "notes": "",
+      "status": "completed",
+      "createdAt": "2025-11-07T06:30:09.734Z",
+      "storedAt": "2025-11-07T06:30:09.754Z"
+    },
+    {
+      "_id": "bill_1762497471861_1fdb6tkro",
+      "billNumber": "BILL-471808-314",
+      "customerPhone": "+919876543210",
+      "customerName": "John",
+      "pharmacyName": "MyPharmacy",
+      "medicines": [
+        {
+          "name": "Aspirin",
+          "quantity": 2,
+          "price": 50,
+          "total": 100
+        }
+      ],
+      "subtotal": 100,
+      "gst": 18,
+      "totalAmount": 118,
+      "paymentMethod": "cash",
+      "notes": "",
+      "status": "completed",
+      "createdAt": "2025-11-07T06:37:51.808Z",
+      "storedAt": "2025-11-07T06:37:51.861Z"
+    }
+  ],
+  "lastUpdated": "2025-11-07T06:37:51.861Z"
+}

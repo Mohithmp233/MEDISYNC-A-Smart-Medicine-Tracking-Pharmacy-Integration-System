@@ -1,0 +1,23 @@
+{
+  "name": "medisync-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "predev": "kill-port 5000 5173 5174 || true",
+    "dev": "concurrently -n backend,frontend -c blue,green \"npm:dev:server\" \"npm:dev:frontend\"",
+    "dev:server": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev -- --open",
+    "start": "npm --prefix backend start",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "kill-port": "^2.0.1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "mongodb": "^6.20.0",
+    "node-fetch": "^3.3.2"
+  }
+}

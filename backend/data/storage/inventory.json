@@ -1,0 +1,19 @@
+{
+  "records": [
+    {
+      "_id": "med_1762496871162_rs1mkilbl",
+      "name": "Aspirin",
+      "stockQuantity": -6,
+      "createdAt": "2025-11-07T06:27:51.162Z",
+      "updatedAt": "2025-11-07T06:37:51.867Z"
+    },
+    {
+      "_id": "med_1762496871162_uchvdg9cx",
+      "name": "Paracetamol",
+      "stockQuantity": -2,
+      "createdAt": "2025-11-07T06:27:51.162Z",
+      "updatedAt": "2025-11-07T06:30:09.758Z"
+    }
+  ],
+  "lastUpdated": "2025-11-07T06:37:51.867Z"
+}

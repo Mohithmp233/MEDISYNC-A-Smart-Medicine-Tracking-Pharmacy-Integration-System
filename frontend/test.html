@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MediSync Test</title>
+</head>
+<body>
+    <h1>✅ MediSync is Running!</h1>
+    <p>Frontend Server: <strong>http://localhost:5173</strong></p>
+    <p>Backend Server: <strong>http://localhost:5002</strong></p>
+    <p><a href="/">Go to App</a></p>
+    <script>
+        console.log('Test page loaded');
+        fetch('http://localhost:5002/api/health')
+            .then(r => r.json())
+            .then(d => console.log('Backend OK:', d))
+            .catch(e => console.log('Backend error:', e));
+    </script>
+</body>
+</html>

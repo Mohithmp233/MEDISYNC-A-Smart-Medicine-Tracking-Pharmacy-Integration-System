@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": "user_1761666071316",
+      "email": "test@example.com",
+      "password": "test123",
+      "name": "Test User",
+      "userType": "patient",
+      "createdAt": "2025-10-28T15:41:11.316Z",
+      "lastLogin": "2025-10-28T15:41:11.316Z",
+      "favorites": [],
+      "appointments": [],
+      "prescriptions": []
+    }
+  ]
+}
